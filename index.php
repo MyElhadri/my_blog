@@ -2,4 +2,8 @@
 require "model.php";
 $posts = getBillets();
 
-require "vueAccueil.php";>
+ob_start();
+require "vueAccueil.php";
+$content = ob_get_clean();
+
+require "gabarit.php";
